@@ -111,7 +111,7 @@ body {
     border: 1px solid var(--border);
     border-radius: 28px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
-    padding: 30px;
+    padding: 26px 30px;
     text-decoration: none;
     color: var(--txt);
     display: flex;
@@ -129,22 +129,29 @@ body {
 
 .c1 {
     align-self: flex-start;
-    z-index: 3;
+    z-index: 4;
     animation: breathe 6s ease-in-out infinite;
 }
 
 .c2 {
     align-self: flex-end;
-    margin-top: -35px;
-    z-index: 2;
-    animation: breathe 6s ease-in-out infinite -2s;
+    margin-top: -32px;
+    z-index: 3;
+    animation: breathe 6s ease-in-out infinite -1.5s;
 }
 
 .c3 {
     align-self: flex-start;
-    margin-top: -35px;
+    margin-top: -32px;
+    z-index: 2;
+    animation: breathe 6s ease-in-out infinite -3s;
+}
+
+.c4 {
+    align-self: flex-end;
+    margin-top: -32px;
     z-index: 1;
-    animation: breathe 6s ease-in-out infinite -4s;
+    animation: breathe 6s ease-in-out infinite -4.5s;
 }
 
 @keyframes breathe {
@@ -212,6 +219,10 @@ body {
     animation-delay: 0.4s;
 }
 
+.c4 .roller {
+    animation-delay: 0.6s;
+}
+
 .roll-text {
     height: 1.1em;
     display: flex;
@@ -245,7 +256,7 @@ body {
 
 .arrow {
     position: absolute;
-    top: 30px;
+    top: 26px;
     right: 25px;
     width: 26px;
     height: 26px;
@@ -289,7 +300,8 @@ body {
     .roller,
     .c1,
     .c2,
-    .c3 {
+    .c3,
+    .c4 {
         animation: none !important;
         transition: none !important;
     }
@@ -373,6 +385,28 @@ body {
                 </div>
             </div>
             <p class="meta">bluetigerincstudios.com</p>
+        </div>
+    </a>
+
+    <a
+        href="https://ayaanahmed.org"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card c4"
+    >
+        <svg class="arrow" viewBox="0 0 24 24">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+
+        <div class="card-content">
+            <div class="title-wrapper">
+                <div class="roller">
+                    <div class="roll-text">Personal</div>
+                    <div class="roll-text roll-accent">Open Portfolio</div>
+                </div>
+            </div>
+            <p class="meta">ayaanahmed.org</p>
         </div>
     </a>
 
